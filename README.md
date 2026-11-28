@@ -14,10 +14,10 @@ At HeyMax, I own the operational backbone. In practice, that looks like:
 
 ## Projects
 
-- **[portfolio-v2](https://github.com/calvindotsg/portfolio-v2)** — My personal landing page [calvin.sg](https://calvin.sg): who I am, what I'm working on now, and a live tracker for this year's cycling and running goals.
-- **[granola-to-minutes](https://github.com/calvindotsg/granola-to-minutes)** — Why should a year of meeting notes stay locked in one vendor's storage? A CLI that migrates Granola's AI summaries, transcripts and human notes into Minutes-native markdown you keep.
-- **[mac-upkeep](https://github.com/calvindotsg/mac-upkeep)** — Why do dev tools scatter caches and updates across macOS with no coordinated cleanup? A zero-config CLI that runs unified maintenance on boot and weekly via launchd.
-- **[homebrew-tap](https://github.com/calvindotsg/homebrew-tap)** — Why ship install instructions when `brew install` exists? A personal tap that turns every CLI above into a one-line install on macOS, auto-bumped by release-please dispatch.
+- **[portfolio-v2](https://github.com/calvindotsg/portfolio-v2).** Why should a landing page go stale the day after I edit it? My personal site [calvin.sg](https://calvin.sg): who I am, what I'm working on now, and pages that update themselves from Strava overnight. They show this year's cycling and running goals, a week-by-week training log, and a wall of every race I've entered.
+- **[granola-to-minutes](https://github.com/calvindotsg/granola-to-minutes).** Why should a year of meeting notes stay locked in one vendor's storage? A CLI that migrates Granola's AI summaries, transcripts and human notes into Minutes-native markdown you keep. Every commit checks the output against the schema Minutes publishes.
+- **[mac-upkeep](https://github.com/calvindotsg/mac-upkeep).** Why do dev tools scatter caches and updates across macOS with no coordinated cleanup? A zero-config CLI that runs unified maintenance on boot and weekly via launchd. It covers Homebrew updates and cleanup, cache pruning, Brewfile enforcement and opt-in git repo syncing.
+- **[homebrew-tap](https://github.com/calvindotsg/homebrew-tap).** Why ship install instructions when `brew install` exists? A personal tap that turns mac-upkeep and the third-party CLIs I rely on into a one-line install on macOS. A mac-upkeep release bumps it by release-please dispatch, and a daily livecheck bumps the rest.
 
 ## Get in Touch
 
