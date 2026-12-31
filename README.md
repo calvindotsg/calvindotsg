@@ -17,15 +17,15 @@ At HeyMax, I own the operational backbone. In practice, that looks like:
 - **[portfolio-v2](https://github.com/calvindotsg/portfolio-v2).** My personal site, [calvin.sg](https://calvin.sg), with pages that update themselves from Strava overnight
 - **[today-mini-app](https://github.com/calvindotsg/today-mini-app).** A Telegram Mini App at [today.calvin.sg](https://today.calvin.sg) that shows what’s on today and what time I leave
 - **[granola-to-minutes](https://github.com/calvindotsg/granola-to-minutes).** A CLI that copies Granola’s summaries, transcripts and notes into Minutes-native markdown
-- **[mac-upkeep](https://github.com/calvindotsg/mac-upkeep).** Why do dev tools scatter caches and updates across macOS with no coordinated cleanup? A zero-config CLI that runs unified maintenance on boot and weekly via launchd. It covers Homebrew updates and cleanup, cache pruning, Brewfile enforcement and opt-in git repo syncing.
+- **[mac-upkeep](https://github.com/calvindotsg/mac-upkeep).** Keeps your Mac clean and current by itself: caches, updates, Brewfile and the git repos you list
 - **[homebrew-tap](https://github.com/calvindotsg/homebrew-tap).** A personal tap that makes mac-upkeep and the third-party CLIs I rely on a one-line install
 
 ### In private
 
 These two live in private repos, so they have no link.
 
-- **Claude Code orchestrator.** Why should I be the one keeping a fleet of AI agents on task? A Claude Code setup where one session runs the others, gates every change, and turns each mistake into a check.
-- **Personal LLM wiki.** Why let what I learn about my own life scatter across apps? A personal LLM wiki that agents keep current across training, money and travel. It scores each forecast against what happened.
+- **Claude Code orchestrator.** My AI agents work while I’m away: one orchestrator runs them and asks only what needs me
+- **Personal LLM wiki.** My AI agents remember my life so I don’t repeat myself, and learn from each wrong forecast
 
 ## Get in Touch
 
